@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<search>
+  <entry>
+    <title>MARKDOWN 的基本语法记录</title>
+    <url>/2025/09/05/MarkDown%20%E7%9A%84%E5%9F%BA%E6%9C%AC%E8%AF%AD%E6%B3%95/</url>
+    <content><![CDATA[<h2 id="一、基本功能"><a href="#一、基本功能" class="headerlink" title="一、基本功能"></a>一、基本功能</h2><h3 id="1-标题"><a href="#1-标题" class="headerlink" title="1 标题"></a>1 标题</h3><ol>
+<li><code>#</code> 一级标题</li>
+<li><code>##</code> 二级标题</li>
+</ol>
+<h3 id="2-字体效果"><a href="#2-字体效果" class="headerlink" title="2 字体效果"></a>2 字体效果</h3><ol>
+<li><code>**   **</code><strong> 代表加粗</strong> </li>
+<li><code>*  *</code>    <em>代表斜体</em></li>
+<li><code>*** ***</code><strong><em> 斜体加粗</em></strong></li>
+<li><code>~~ ~~</code>   <del>加删除线的文字</del></li>
+<li><code>~~*  ~~*</code>  <del><em>斜体删除文字</em></del></li>
+</ol>
+<h3 id="3-引用"><a href="#3-引用" class="headerlink" title="3 引用"></a>3 引用</h3><p>使用&gt;添加引用效果</p>
+<blockquote>
+<p>引用 </p>
+</blockquote>
+<h3 id="4-列表"><a href="#4-列表" class="headerlink" title="4 列表"></a>4 列表</h3><p>无序列表 - 内容</p>
+<ul>
+<li>内容1</li>
+<li>内容2</li>
+</ul>
+<p>有序列表 1. </p>
+<h3 id="5-分割线"><a href="#5-分割线" class="headerlink" title="5 分割线"></a>5 分割线</h3><p>三个或者三个以上的 —-</p>
+<h3 id="6-链接"><a href="#6-链接" class="headerlink" title="6 链接"></a>6 链接</h3><p>[参考的博客主页]（<a href="https://nickxu.me/2022/02/20/Hexo-Butterfly-建站指南（五）日常写作/">Hexo + Butterfly 建站指南（五）日常写作 | NX の 博客</a>）</p>
+<h3 id="7-图片"><a href="#7-图片" class="headerlink" title="7 图片"></a>7 图片</h3><p><img src="https://pic9.sucaisucai.com/13/10/13810309_2.jpg" alt=""></p>
+<h3 id="8-表格"><a href="#8-表格" class="headerlink" title="8 表格"></a>8 表格</h3><ul>
+<li><code>-:</code>内容和标题栏居右对齐</li>
+<li><code>:-</code>内容和标题栏居左对齐</li>
+<li><code>:-:</code>内容和标题栏居中对齐</li>
+</ul>
+<figure class="highlight plaintext"><table><tr><td class="code"><pre><span class="line">|  表头   | 表头  |</span><br><span class="line">|  ----  | ----  |</span><br><span class="line">| 单元格  | 单元格 |</span><br><span class="line">| 单元格  | 单元格 |</span><br></pre></td></tr></table></figure>
+<h3 id="9-代码块"><a href="#9-代码块" class="headerlink" title="9 代码块"></a>9 代码块</h3><pre><code class="lang-count```">
+```三个点，英文输入法的波浪线单击
+</code></pre>
+]]></content>
+      <categories>
+        <category>学习笔记</category>
+      </categories>
+      <tags>
+        <tag>hexo 搭建网页学习</tag>
+      </tags>
+  </entry>
+  <entry>
+    <title>Hello World</title>
+    <url>/2025/09/04/hello-world/</url>
+    <content><![CDATA[<p>Welcome to <a href="https://hexo.io/">Hexo</a>! This is your very first post. Check <a href="https://hexo.io/docs/">documentation</a> for more info. If you get any problems when using Hexo, you can find the answer in <a href="https://hexo.io/docs/troubleshooting.html">troubleshooting</a> or you can ask me on <a href="https://github.com/hexojs/hexo/issues">GitHub</a>.</p>
+<h2 id="Quick-Start"><a href="#Quick-Start" class="headerlink" title="Quick Start"></a>Quick Start</h2><h3 id="Create-a-new-post"><a href="#Create-a-new-post" class="headerlink" title="Create a new post"></a>Create a new post</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo new <span class="string">&quot;My New Post&quot;</span></span><br></pre></td></tr></table></figure>
+<p>More info: <a href="https://hexo.io/docs/writing.html">Writing</a></p>
+<h3 id="Run-server"><a href="#Run-server" class="headerlink" title="Run server"></a>Run server</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo server</span><br></pre></td></tr></table></figure>
+<p>More info: <a href="https://hexo.io/docs/server.html">Server</a></p>
+<h3 id="Generate-static-files"><a href="#Generate-static-files" class="headerlink" title="Generate static files"></a>Generate static files</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo generate</span><br></pre></td></tr></table></figure>
+<p>More info: <a href="https://hexo.io/docs/generating.html">Generating</a></p>
+<h3 id="Deploy-to-remote-sites"><a href="#Deploy-to-remote-sites" class="headerlink" title="Deploy to remote sites"></a>Deploy to remote sites</h3><figure class="highlight bash"><table><tr><td class="code"><pre><span class="line">$ hexo deploy</span><br></pre></td></tr></table></figure>
+<p>More info: <a href="https://hexo.io/docs/one-command-deployment.html">Deployment</a></p>
+]]></content>
+  </entry>
+</search>
